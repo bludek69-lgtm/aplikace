@@ -6,13 +6,13 @@
     "sha256": "1d4bbf02a53a0a99f983351926e1a0148a4a6fd6dc5cee7870ed714ffd8972ee"
   },
   "budline": {
-    "version": "1.2.127",
+    "version": "1.2.128",
     "stage": "beta",
-    "url": "https://github.com/bludek69-lgtm/aplikace/releases/download/apps/BudLinePanel-v1.2.127-Setup.exe",
-    "sha256": "0cd137770e34bad0cdd2436beb7157a408ee77bc871d4aa71b9de9577ce756a5",
+    "url": "https://github.com/bludek69-lgtm/aplikace/releases/download/apps/BudLinePanel-v1.2.128-Setup.exe",
+    "sha256": "1f5ad3168348db9af8fac4636cddf78cb42dfa461d1b8e80d7ab9c7950aecdc1",
     "url_mac": "https://github.com/bludek69-lgtm/aplikace/releases/download/apps/BudLinePanel.dmg",
-    "sha256_mac": "d4c446678f63a4d8f98e5e4f39f22a3d096a64d6c53fcc5e70d3e41646d7c3c8",
-    "sig_ed25519": "tRS5BKDcVKxNLcDOCgRX8yAg9hjUv2QHUQZjZwquLAgtvQv3KZkv3bPvULx3EhbMdp/GnBksPRZ98NvNdQPEAw=="
+    "sha256_mac": "5a92a6fd8cf3e72d4523294474d6fed8ff8e97230f4be0715c30f71830fd809a",
+    "sig_ed25519": "5qo9iEL543EuJT8yaH5nhPxIFMjK7H83RzUG87lvqIobRffKSW+lygLMDi4UU+r4/hC9QFljMSHWRLMciqk6BA=="
   },
   "italia": {
     "version": "1.11.0",
